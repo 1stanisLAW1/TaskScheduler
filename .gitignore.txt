@@ -1,0 +1,62 @@
+# Build directories
+build/
+Debug/
+Release/
+x64/
+x86/
+*.pro.user
+*.pro.user.*
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.pdb
+*.idb
+*.ilk
+
+# Qt Creator files
+*.autosave
+
+# Qt moc files
+moc_*.cpp
+moc_*.h
+
+# Qt rcc files
+qrc_*.cpp
+
+# Qt ui files
+ui_*.h
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vs/
+.idea/
+*.swp
+*.swo
+*~
